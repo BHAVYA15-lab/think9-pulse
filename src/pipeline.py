@@ -18,8 +18,12 @@ risk engine), swapped from security telemetry to consumer feedback text.
 
 import pandas as pd
 import numpy as np
+import pathlib
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
 from sklearn.ensemble import IsolationForest
+
+DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
+DATA_DIR.mkdir(exist_ok=True)
 
 analyzer = SentimentIntensityAnalyzer()
 
@@ -140,14 +144,14 @@ def stage5_route_alerts(df: pd.DataFrame, spikes: pd.DataFrame) -> pd.DataFrame:
 
 
 def run_full_pipeline():
-    df = pd.read_csv("/home/claude/think9-pulse/data/feedback_raw.csv")
+    df = pd.read_csv(DATA_DIR / "feedback_raw.csv")
     df = run_stage1_3(df)
     spikes = stage4_anomaly_detection(df)
     alerts = stage5_route_alerts(df, spikes)
 
-    df.to_csv("/home/claude/think9-pulse/data/feedback_scored.csv", index=False)
-    spikes.to_csv("/home/claude/think9-pulse/data/spikes.csv", index=False)
-    alerts.to_csv("/home/claude/think9-pulse/data/alerts.csv", index=False)
+    df.to_csv(DATA_DIR / "feedback_scored.csv", index=False)
+    spikes.to_csv(DATA_DIR / "spikes.csv", index=False)
+    alerts.to_csv(DATA_DIR / "alerts.csv", index=False)
 
     # quick accuracy check of the zero-cost keyword classifier against the
     # synthetic ground-truth label, just so the pitch doesn't overclaim

@@ -12,9 +12,13 @@ anomaly-detection stage in pipeline.py has something real to catch.
 
 import random
 import datetime as dt
+import pathlib
 import pandas as pd
 
 random.seed(42)
+
+DATA_DIR = pathlib.Path(__file__).resolve().parent.parent / "data"
+DATA_DIR.mkdir(exist_ok=True)
 
 BRANDS = ["GlowRoot (Skincare)", "MunchWaale (Snacks)", "Vitalis (Wellness)",
           "Aroura (Home Fragrance)", "LittleNest (Baby Care)"]
@@ -133,7 +137,7 @@ def main():
     df = pd.DataFrame(rows)
     df["review_id"] = [f"R{i:05d}" for i in range(len(df))]
     df = df[["review_id", "brand", "source", "date", "rating", "text", "true_category"]]
-    df.to_csv("/home/claude/think9-pulse/data/feedback_raw.csv", index=False)
+    df.to_csv(DATA_DIR / "feedback_raw.csv", index=False)
     print(f"Generated {len(df)} synthetic feedback rows across {len(BRANDS)} brands -> data/feedback_raw.csv")
 
 
