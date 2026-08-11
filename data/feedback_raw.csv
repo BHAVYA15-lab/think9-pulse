@@ -1,0 +1,1070 @@
+review_id,brand,source,date,rating,text,true_category
+R00000,GlowRoot (Skincare),App Store,2026-07-06,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00001,GlowRoot (Skincare),Support Chat,2026-07-06,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00002,GlowRoot (Skincare),App Store,2026-07-06,2,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00003,GlowRoot (Skincare),Flipkart,2026-07-06,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00004,GlowRoot (Skincare),WhatsApp Business,2026-07-06,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00005,GlowRoot (Skincare),Amazon,2026-07-06,2,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00006,GlowRoot (Skincare),Amazon,2026-07-06,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00007,GlowRoot (Skincare),Amazon,2026-07-06,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00008,MunchWaale (Snacks),Play Store,2026-07-06,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00009,MunchWaale (Snacks),App Store,2026-07-06,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00010,MunchWaale (Snacks),Support Chat,2026-07-06,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00011,Vitalis (Wellness),Flipkart,2026-07-06,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00012,Vitalis (Wellness),Play Store,2026-07-06,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00013,Vitalis (Wellness),Play Store,2026-07-06,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00014,Vitalis (Wellness),Support Chat,2026-07-06,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00015,Vitalis (Wellness),Flipkart,2026-07-06,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00016,Vitalis (Wellness),Support Chat,2026-07-06,5,"Great value for money, will gift this to my whole family",positive_praise
+R00017,Aroura (Home Fragrance),Play Store,2026-07-06,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00018,Aroura (Home Fragrance),Amazon,2026-07-06,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00019,Aroura (Home Fragrance),WhatsApp Business,2026-07-06,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00020,Aroura (Home Fragrance),Flipkart,2026-07-06,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00021,LittleNest (Baby Care),Flipkart,2026-07-06,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00022,LittleNest (Baby Care),Amazon,2026-07-06,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00023,LittleNest (Baby Care),Instagram Comments,2026-07-06,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00024,LittleNest (Baby Care),Support Chat,2026-07-06,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00025,GlowRoot (Skincare),Amazon,2026-07-07,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00026,GlowRoot (Skincare),App Store,2026-07-07,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00027,GlowRoot (Skincare),Play Store,2026-07-07,3,Subscription auto-renewed at a higher price without clear notice,pricing
+R00028,MunchWaale (Snacks),Play Store,2026-07-07,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00029,MunchWaale (Snacks),Support Chat,2026-07-07,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00030,MunchWaale (Snacks),Instagram Comments,2026-07-07,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00031,MunchWaale (Snacks),Support Chat,2026-07-07,3,Would love a travel-size version of this for my gym bag,feature_request
+R00032,MunchWaale (Snacks),Play Store,2026-07-07,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00033,Vitalis (Wellness),Flipkart,2026-07-07,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00034,Vitalis (Wellness),Flipkart,2026-07-07,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00035,Vitalis (Wellness),Instagram Comments,2026-07-07,4,"Great value for money, will gift this to my whole family",positive_praise
+R00036,Vitalis (Wellness),Amazon,2026-07-07,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00037,Vitalis (Wellness),Flipkart,2026-07-07,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00038,Vitalis (Wellness),App Store,2026-07-07,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00039,Vitalis (Wellness),Amazon,2026-07-07,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00040,Vitalis (Wellness),Flipkart,2026-07-07,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00041,Aroura (Home Fragrance),Instagram Comments,2026-07-07,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00042,Aroura (Home Fragrance),Play Store,2026-07-07,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00043,Aroura (Home Fragrance),Instagram Comments,2026-07-07,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00044,Aroura (Home Fragrance),Play Store,2026-07-07,5,"Great value for money, will gift this to my whole family",positive_praise
+R00045,Aroura (Home Fragrance),WhatsApp Business,2026-07-07,5,"Great value for money, will gift this to my whole family",positive_praise
+R00046,Aroura (Home Fragrance),WhatsApp Business,2026-07-07,4,"Great value for money, will gift this to my whole family",positive_praise
+R00047,Aroura (Home Fragrance),Amazon,2026-07-07,5,"Great value for money, will gift this to my whole family",positive_praise
+R00048,LittleNest (Baby Care),Amazon,2026-07-07,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00049,LittleNest (Baby Care),Amazon,2026-07-07,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00050,LittleNest (Baby Care),Flipkart,2026-07-07,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00051,LittleNest (Baby Care),Flipkart,2026-07-07,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00052,LittleNest (Baby Care),Flipkart,2026-07-07,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00053,LittleNest (Baby Care),App Store,2026-07-07,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00054,LittleNest (Baby Care),WhatsApp Business,2026-07-07,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00055,GlowRoot (Skincare),WhatsApp Business,2026-07-08,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00056,GlowRoot (Skincare),Flipkart,2026-07-08,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00057,GlowRoot (Skincare),WhatsApp Business,2026-07-08,4,Would love a travel-size version of this for my gym bag,feature_request
+R00058,MunchWaale (Snacks),App Store,2026-07-08,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00059,MunchWaale (Snacks),Instagram Comments,2026-07-08,5,"Great value for money, will gift this to my whole family",positive_praise
+R00060,MunchWaale (Snacks),Amazon,2026-07-08,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00061,MunchWaale (Snacks),WhatsApp Business,2026-07-08,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00062,MunchWaale (Snacks),Support Chat,2026-07-08,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00063,MunchWaale (Snacks),Flipkart,2026-07-08,4,Would love a travel-size version of this for my gym bag,feature_request
+R00064,MunchWaale (Snacks),Flipkart,2026-07-08,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00065,MunchWaale (Snacks),Amazon,2026-07-08,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00066,Vitalis (Wellness),Amazon,2026-07-08,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00067,Vitalis (Wellness),Instagram Comments,2026-07-08,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00068,Vitalis (Wellness),Support Chat,2026-07-08,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00069,Vitalis (Wellness),Flipkart,2026-07-08,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00070,Aroura (Home Fragrance),Support Chat,2026-07-08,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00071,Aroura (Home Fragrance),Support Chat,2026-07-08,1,"Found what looks like mould inside the sealed pouch, worried about food safety",safety_urgent
+R00072,Aroura (Home Fragrance),Support Chat,2026-07-08,3,Would love a travel-size version of this for my gym bag,feature_request
+R00073,Aroura (Home Fragrance),Amazon,2026-07-08,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00074,Aroura (Home Fragrance),Instagram Comments,2026-07-08,4,"Great value for money, will gift this to my whole family",positive_praise
+R00075,Aroura (Home Fragrance),Flipkart,2026-07-08,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00076,LittleNest (Baby Care),Flipkart,2026-07-08,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00077,LittleNest (Baby Care),WhatsApp Business,2026-07-08,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00078,LittleNest (Baby Care),Amazon,2026-07-08,4,"Great value for money, will gift this to my whole family",positive_praise
+R00079,LittleNest (Baby Care),WhatsApp Business,2026-07-08,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00080,LittleNest (Baby Care),Instagram Comments,2026-07-08,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00081,LittleNest (Baby Care),WhatsApp Business,2026-07-08,5,"Great value for money, will gift this to my whole family",positive_praise
+R00082,LittleNest (Baby Care),Instagram Comments,2026-07-08,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00083,LittleNest (Baby Care),Flipkart,2026-07-08,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00084,GlowRoot (Skincare),Support Chat,2026-07-09,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00085,GlowRoot (Skincare),WhatsApp Business,2026-07-09,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00086,GlowRoot (Skincare),Flipkart,2026-07-09,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00087,GlowRoot (Skincare),Instagram Comments,2026-07-09,4,Would love a travel-size version of this for my gym bag,feature_request
+R00088,GlowRoot (Skincare),WhatsApp Business,2026-07-09,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00089,GlowRoot (Skincare),App Store,2026-07-09,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00090,GlowRoot (Skincare),Amazon,2026-07-09,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00091,GlowRoot (Skincare),Flipkart,2026-07-09,5,"Great value for money, will gift this to my whole family",positive_praise
+R00092,MunchWaale (Snacks),Amazon,2026-07-09,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00093,MunchWaale (Snacks),Support Chat,2026-07-09,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00094,MunchWaale (Snacks),Instagram Comments,2026-07-09,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00095,Vitalis (Wellness),Instagram Comments,2026-07-09,5,"Great value for money, will gift this to my whole family",positive_praise
+R00096,Vitalis (Wellness),Flipkart,2026-07-09,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00097,Vitalis (Wellness),Support Chat,2026-07-09,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00098,Aroura (Home Fragrance),Instagram Comments,2026-07-09,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00099,Aroura (Home Fragrance),Amazon,2026-07-09,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00100,Aroura (Home Fragrance),WhatsApp Business,2026-07-09,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00101,Aroura (Home Fragrance),App Store,2026-07-09,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00102,Aroura (Home Fragrance),WhatsApp Business,2026-07-09,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00103,Aroura (Home Fragrance),Instagram Comments,2026-07-09,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00104,Aroura (Home Fragrance),Flipkart,2026-07-09,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00105,Aroura (Home Fragrance),WhatsApp Business,2026-07-09,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00106,LittleNest (Baby Care),App Store,2026-07-09,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00107,LittleNest (Baby Care),Instagram Comments,2026-07-09,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00108,LittleNest (Baby Care),Support Chat,2026-07-09,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00109,LittleNest (Baby Care),WhatsApp Business,2026-07-09,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00110,LittleNest (Baby Care),App Store,2026-07-09,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00111,LittleNest (Baby Care),Flipkart,2026-07-09,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00112,GlowRoot (Skincare),Instagram Comments,2026-07-10,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00113,GlowRoot (Skincare),Support Chat,2026-07-10,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00114,GlowRoot (Skincare),WhatsApp Business,2026-07-10,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00115,GlowRoot (Skincare),Instagram Comments,2026-07-10,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00116,GlowRoot (Skincare),WhatsApp Business,2026-07-10,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00117,GlowRoot (Skincare),Instagram Comments,2026-07-10,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00118,GlowRoot (Skincare),Play Store,2026-07-10,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00119,MunchWaale (Snacks),Support Chat,2026-07-10,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00120,MunchWaale (Snacks),Play Store,2026-07-10,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00121,MunchWaale (Snacks),Flipkart,2026-07-10,5,"Great value for money, will gift this to my whole family",positive_praise
+R00122,MunchWaale (Snacks),Play Store,2026-07-10,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00123,MunchWaale (Snacks),Flipkart,2026-07-10,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00124,MunchWaale (Snacks),Flipkart,2026-07-10,2,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00125,MunchWaale (Snacks),App Store,2026-07-10,4,Would love a travel-size version of this for my gym bag,feature_request
+R00126,MunchWaale (Snacks),WhatsApp Business,2026-07-10,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00127,Vitalis (Wellness),Amazon,2026-07-10,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00128,Vitalis (Wellness),Play Store,2026-07-10,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00129,Vitalis (Wellness),App Store,2026-07-10,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00130,Vitalis (Wellness),Amazon,2026-07-10,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00131,Vitalis (Wellness),WhatsApp Business,2026-07-10,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00132,Vitalis (Wellness),Amazon,2026-07-10,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00133,Vitalis (Wellness),Support Chat,2026-07-10,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00134,Vitalis (Wellness),Amazon,2026-07-10,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00135,Aroura (Home Fragrance),Instagram Comments,2026-07-10,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00136,Aroura (Home Fragrance),WhatsApp Business,2026-07-10,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00137,Aroura (Home Fragrance),Amazon,2026-07-10,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00138,Aroura (Home Fragrance),Amazon,2026-07-10,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00139,Aroura (Home Fragrance),App Store,2026-07-10,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00140,Aroura (Home Fragrance),Amazon,2026-07-10,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00141,Aroura (Home Fragrance),Play Store,2026-07-10,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00142,LittleNest (Baby Care),WhatsApp Business,2026-07-10,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00143,LittleNest (Baby Care),Flipkart,2026-07-10,5,"Great value for money, will gift this to my whole family",positive_praise
+R00144,LittleNest (Baby Care),WhatsApp Business,2026-07-10,4,"Great value for money, will gift this to my whole family",positive_praise
+R00145,LittleNest (Baby Care),WhatsApp Business,2026-07-10,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00146,LittleNest (Baby Care),Play Store,2026-07-10,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00147,LittleNest (Baby Care),App Store,2026-07-10,2,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00148,LittleNest (Baby Care),Play Store,2026-07-10,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00149,LittleNest (Baby Care),Instagram Comments,2026-07-10,4,"Great value for money, will gift this to my whole family",positive_praise
+R00150,LittleNest (Baby Care),Amazon,2026-07-10,5,"Great value for money, will gift this to my whole family",positive_praise
+R00151,GlowRoot (Skincare),Flipkart,2026-07-11,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00152,GlowRoot (Skincare),Play Store,2026-07-11,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00153,GlowRoot (Skincare),Instagram Comments,2026-07-11,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00154,GlowRoot (Skincare),WhatsApp Business,2026-07-11,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00155,GlowRoot (Skincare),Amazon,2026-07-11,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00156,GlowRoot (Skincare),Flipkart,2026-07-11,2,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00157,MunchWaale (Snacks),Support Chat,2026-07-11,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00158,MunchWaale (Snacks),Support Chat,2026-07-11,4,Would love a travel-size version of this for my gym bag,feature_request
+R00159,MunchWaale (Snacks),App Store,2026-07-11,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00160,MunchWaale (Snacks),App Store,2026-07-11,4,"Great value for money, will gift this to my whole family",positive_praise
+R00161,MunchWaale (Snacks),Amazon,2026-07-11,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00162,Vitalis (Wellness),App Store,2026-07-11,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00163,Vitalis (Wellness),Instagram Comments,2026-07-11,4,"Great value for money, will gift this to my whole family",positive_praise
+R00164,Vitalis (Wellness),App Store,2026-07-11,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00165,Vitalis (Wellness),WhatsApp Business,2026-07-11,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00166,Vitalis (Wellness),Flipkart,2026-07-11,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00167,Aroura (Home Fragrance),Play Store,2026-07-11,3,Would love a travel-size version of this for my gym bag,feature_request
+R00168,Aroura (Home Fragrance),WhatsApp Business,2026-07-11,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00169,Aroura (Home Fragrance),Instagram Comments,2026-07-11,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00170,Aroura (Home Fragrance),Support Chat,2026-07-11,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00171,Aroura (Home Fragrance),WhatsApp Business,2026-07-11,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00172,Aroura (Home Fragrance),Flipkart,2026-07-11,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00173,Aroura (Home Fragrance),Instagram Comments,2026-07-11,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00174,Aroura (Home Fragrance),Instagram Comments,2026-07-11,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00175,Aroura (Home Fragrance),App Store,2026-07-11,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00176,LittleNest (Baby Care),Support Chat,2026-07-11,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00177,LittleNest (Baby Care),App Store,2026-07-11,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00178,LittleNest (Baby Care),Flipkart,2026-07-11,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00179,LittleNest (Baby Care),WhatsApp Business,2026-07-11,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00180,LittleNest (Baby Care),App Store,2026-07-11,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00181,GlowRoot (Skincare),Amazon,2026-07-12,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00182,GlowRoot (Skincare),Play Store,2026-07-12,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00183,GlowRoot (Skincare),Play Store,2026-07-12,5,"Great value for money, will gift this to my whole family",positive_praise
+R00184,GlowRoot (Skincare),Amazon,2026-07-12,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00185,GlowRoot (Skincare),Instagram Comments,2026-07-12,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00186,GlowRoot (Skincare),App Store,2026-07-12,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00187,MunchWaale (Snacks),Flipkart,2026-07-12,3,Would love a travel-size version of this for my gym bag,feature_request
+R00188,MunchWaale (Snacks),Instagram Comments,2026-07-12,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00189,MunchWaale (Snacks),Support Chat,2026-07-12,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00190,MunchWaale (Snacks),Instagram Comments,2026-07-12,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00191,MunchWaale (Snacks),Flipkart,2026-07-12,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00192,MunchWaale (Snacks),Instagram Comments,2026-07-12,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00193,MunchWaale (Snacks),Play Store,2026-07-12,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00194,Vitalis (Wellness),App Store,2026-07-12,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00195,Vitalis (Wellness),Instagram Comments,2026-07-12,4,Would love a travel-size version of this for my gym bag,feature_request
+R00196,Vitalis (Wellness),App Store,2026-07-12,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00197,Aroura (Home Fragrance),Amazon,2026-07-12,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00198,Aroura (Home Fragrance),Instagram Comments,2026-07-12,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00199,Aroura (Home Fragrance),WhatsApp Business,2026-07-12,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00200,Aroura (Home Fragrance),Play Store,2026-07-12,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00201,Aroura (Home Fragrance),Instagram Comments,2026-07-12,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00202,Aroura (Home Fragrance),Amazon,2026-07-12,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00203,Aroura (Home Fragrance),WhatsApp Business,2026-07-12,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00204,Aroura (Home Fragrance),App Store,2026-07-12,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00205,Aroura (Home Fragrance),App Store,2026-07-12,4,Would love a travel-size version of this for my gym bag,feature_request
+R00206,LittleNest (Baby Care),Flipkart,2026-07-12,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00207,LittleNest (Baby Care),Instagram Comments,2026-07-12,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00208,LittleNest (Baby Care),App Store,2026-07-12,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00209,LittleNest (Baby Care),WhatsApp Business,2026-07-12,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00210,LittleNest (Baby Care),Support Chat,2026-07-12,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00211,LittleNest (Baby Care),WhatsApp Business,2026-07-12,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00212,LittleNest (Baby Care),Support Chat,2026-07-12,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00213,LittleNest (Baby Care),Play Store,2026-07-12,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00214,GlowRoot (Skincare),Support Chat,2026-07-13,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00215,GlowRoot (Skincare),App Store,2026-07-13,1,"Skin started burning and peeling after use, needed medical attention",safety_urgent
+R00216,GlowRoot (Skincare),WhatsApp Business,2026-07-13,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00217,GlowRoot (Skincare),Play Store,2026-07-13,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00218,GlowRoot (Skincare),Flipkart,2026-07-13,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00219,GlowRoot (Skincare),App Store,2026-07-13,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00220,GlowRoot (Skincare),Amazon,2026-07-13,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00221,GlowRoot (Skincare),Flipkart,2026-07-13,3,Would love a travel-size version of this for my gym bag,feature_request
+R00222,MunchWaale (Snacks),Support Chat,2026-07-13,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00223,MunchWaale (Snacks),App Store,2026-07-13,5,"Great value for money, will gift this to my whole family",positive_praise
+R00224,MunchWaale (Snacks),Amazon,2026-07-13,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00225,MunchWaale (Snacks),Flipkart,2026-07-13,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00226,Vitalis (Wellness),Support Chat,2026-07-13,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00227,Vitalis (Wellness),App Store,2026-07-13,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00228,Vitalis (Wellness),Support Chat,2026-07-13,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00229,Vitalis (Wellness),WhatsApp Business,2026-07-13,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00230,Aroura (Home Fragrance),App Store,2026-07-13,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00231,Aroura (Home Fragrance),Instagram Comments,2026-07-13,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00232,Aroura (Home Fragrance),Instagram Comments,2026-07-13,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00233,Aroura (Home Fragrance),WhatsApp Business,2026-07-13,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00234,LittleNest (Baby Care),App Store,2026-07-13,4,"Great value for money, will gift this to my whole family",positive_praise
+R00235,LittleNest (Baby Care),Support Chat,2026-07-13,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00236,LittleNest (Baby Care),Flipkart,2026-07-13,4,"Great value for money, will gift this to my whole family",positive_praise
+R00237,LittleNest (Baby Care),WhatsApp Business,2026-07-13,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00238,LittleNest (Baby Care),App Store,2026-07-13,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00239,LittleNest (Baby Care),Instagram Comments,2026-07-13,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00240,LittleNest (Baby Care),Play Store,2026-07-13,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00241,LittleNest (Baby Care),Amazon,2026-07-13,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00242,GlowRoot (Skincare),Support Chat,2026-07-14,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00243,GlowRoot (Skincare),App Store,2026-07-14,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00244,GlowRoot (Skincare),Support Chat,2026-07-14,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00245,GlowRoot (Skincare),WhatsApp Business,2026-07-14,5,"Great value for money, will gift this to my whole family",positive_praise
+R00246,GlowRoot (Skincare),Flipkart,2026-07-14,5,"Great value for money, will gift this to my whole family",positive_praise
+R00247,GlowRoot (Skincare),Amazon,2026-07-14,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00248,GlowRoot (Skincare),Instagram Comments,2026-07-14,5,"Great value for money, will gift this to my whole family",positive_praise
+R00249,MunchWaale (Snacks),Instagram Comments,2026-07-14,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00250,MunchWaale (Snacks),Support Chat,2026-07-14,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00251,MunchWaale (Snacks),Support Chat,2026-07-14,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00252,MunchWaale (Snacks),Support Chat,2026-07-14,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00253,Vitalis (Wellness),Flipkart,2026-07-14,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00254,Vitalis (Wellness),WhatsApp Business,2026-07-14,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00255,Vitalis (Wellness),App Store,2026-07-14,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00256,Vitalis (Wellness),Support Chat,2026-07-14,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00257,Vitalis (Wellness),Flipkart,2026-07-14,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00258,Vitalis (Wellness),WhatsApp Business,2026-07-14,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00259,Vitalis (Wellness),Amazon,2026-07-14,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00260,Vitalis (Wellness),WhatsApp Business,2026-07-14,5,"Great value for money, will gift this to my whole family",positive_praise
+R00261,Aroura (Home Fragrance),Play Store,2026-07-14,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00262,Aroura (Home Fragrance),Instagram Comments,2026-07-14,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00263,Aroura (Home Fragrance),WhatsApp Business,2026-07-14,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00264,Aroura (Home Fragrance),Flipkart,2026-07-14,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00265,Aroura (Home Fragrance),Amazon,2026-07-14,5,"Great value for money, will gift this to my whole family",positive_praise
+R00266,Aroura (Home Fragrance),Amazon,2026-07-14,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00267,LittleNest (Baby Care),Amazon,2026-07-14,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00268,LittleNest (Baby Care),WhatsApp Business,2026-07-14,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00269,LittleNest (Baby Care),Support Chat,2026-07-14,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00270,LittleNest (Baby Care),App Store,2026-07-14,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00271,LittleNest (Baby Care),Flipkart,2026-07-14,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00272,LittleNest (Baby Care),Instagram Comments,2026-07-14,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00273,LittleNest (Baby Care),Instagram Comments,2026-07-14,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00274,LittleNest (Baby Care),Amazon,2026-07-14,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00275,LittleNest (Baby Care),App Store,2026-07-14,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00276,GlowRoot (Skincare),Play Store,2026-07-15,4,Would love a travel-size version of this for my gym bag,feature_request
+R00277,GlowRoot (Skincare),App Store,2026-07-15,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00278,GlowRoot (Skincare),App Store,2026-07-15,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00279,MunchWaale (Snacks),Flipkart,2026-07-15,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00280,MunchWaale (Snacks),Flipkart,2026-07-15,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00281,MunchWaale (Snacks),Instagram Comments,2026-07-15,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00282,MunchWaale (Snacks),WhatsApp Business,2026-07-15,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00283,Vitalis (Wellness),Play Store,2026-07-15,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00284,Vitalis (Wellness),Instagram Comments,2026-07-15,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00285,Vitalis (Wellness),Support Chat,2026-07-15,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00286,Aroura (Home Fragrance),App Store,2026-07-15,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00287,Aroura (Home Fragrance),Flipkart,2026-07-15,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00288,Aroura (Home Fragrance),Flipkart,2026-07-15,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00289,LittleNest (Baby Care),Flipkart,2026-07-15,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00290,LittleNest (Baby Care),Instagram Comments,2026-07-15,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00291,LittleNest (Baby Care),Instagram Comments,2026-07-15,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00292,LittleNest (Baby Care),Flipkart,2026-07-15,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00293,LittleNest (Baby Care),Support Chat,2026-07-15,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00294,LittleNest (Baby Care),Flipkart,2026-07-15,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00295,LittleNest (Baby Care),Flipkart,2026-07-15,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00296,GlowRoot (Skincare),Flipkart,2026-07-16,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00297,GlowRoot (Skincare),Amazon,2026-07-16,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00298,GlowRoot (Skincare),Play Store,2026-07-16,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00299,GlowRoot (Skincare),WhatsApp Business,2026-07-16,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00300,GlowRoot (Skincare),Instagram Comments,2026-07-16,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00301,GlowRoot (Skincare),Support Chat,2026-07-16,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00302,GlowRoot (Skincare),Play Store,2026-07-16,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00303,GlowRoot (Skincare),App Store,2026-07-16,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00304,MunchWaale (Snacks),Support Chat,2026-07-16,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00305,MunchWaale (Snacks),WhatsApp Business,2026-07-16,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00306,MunchWaale (Snacks),Instagram Comments,2026-07-16,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00307,MunchWaale (Snacks),WhatsApp Business,2026-07-16,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00308,Vitalis (Wellness),Support Chat,2026-07-16,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00309,Vitalis (Wellness),App Store,2026-07-16,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00310,Vitalis (Wellness),Instagram Comments,2026-07-16,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00311,Vitalis (Wellness),Instagram Comments,2026-07-16,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00312,Vitalis (Wellness),Instagram Comments,2026-07-16,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00313,Vitalis (Wellness),Flipkart,2026-07-16,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00314,Vitalis (Wellness),WhatsApp Business,2026-07-16,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00315,Vitalis (Wellness),WhatsApp Business,2026-07-16,1,"Found what looks like mould inside the sealed pouch, worried about food safety",safety_urgent
+R00316,Vitalis (Wellness),Support Chat,2026-07-16,4,Would love a travel-size version of this for my gym bag,feature_request
+R00317,Aroura (Home Fragrance),App Store,2026-07-16,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00318,Aroura (Home Fragrance),Instagram Comments,2026-07-16,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00319,Aroura (Home Fragrance),App Store,2026-07-16,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00320,LittleNest (Baby Care),WhatsApp Business,2026-07-16,5,"Great value for money, will gift this to my whole family",positive_praise
+R00321,LittleNest (Baby Care),Flipkart,2026-07-16,5,"Great value for money, will gift this to my whole family",positive_praise
+R00322,LittleNest (Baby Care),WhatsApp Business,2026-07-16,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00323,LittleNest (Baby Care),Play Store,2026-07-16,4,Would love a travel-size version of this for my gym bag,feature_request
+R00324,LittleNest (Baby Care),Amazon,2026-07-16,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00325,GlowRoot (Skincare),Flipkart,2026-07-17,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00326,GlowRoot (Skincare),WhatsApp Business,2026-07-17,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00327,GlowRoot (Skincare),Play Store,2026-07-17,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00328,GlowRoot (Skincare),Support Chat,2026-07-17,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00329,GlowRoot (Skincare),Instagram Comments,2026-07-17,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00330,MunchWaale (Snacks),App Store,2026-07-17,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00331,MunchWaale (Snacks),App Store,2026-07-17,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00332,MunchWaale (Snacks),Play Store,2026-07-17,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00333,MunchWaale (Snacks),Play Store,2026-07-17,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00334,MunchWaale (Snacks),WhatsApp Business,2026-07-17,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00335,Vitalis (Wellness),App Store,2026-07-17,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00336,Vitalis (Wellness),App Store,2026-07-17,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00337,Vitalis (Wellness),App Store,2026-07-17,3,Subscription auto-renewed at a higher price without clear notice,pricing
+R00338,Vitalis (Wellness),Play Store,2026-07-17,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00339,Vitalis (Wellness),Instagram Comments,2026-07-17,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00340,Vitalis (Wellness),App Store,2026-07-17,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00341,Vitalis (Wellness),WhatsApp Business,2026-07-17,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00342,Aroura (Home Fragrance),WhatsApp Business,2026-07-17,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00343,Aroura (Home Fragrance),Instagram Comments,2026-07-17,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00344,Aroura (Home Fragrance),Play Store,2026-07-17,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00345,Aroura (Home Fragrance),Amazon,2026-07-17,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00346,Aroura (Home Fragrance),Flipkart,2026-07-17,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00347,Aroura (Home Fragrance),Amazon,2026-07-17,1,"Found what looks like mould inside the sealed pouch, worried about food safety",safety_urgent
+R00348,Aroura (Home Fragrance),Support Chat,2026-07-17,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00349,Aroura (Home Fragrance),Instagram Comments,2026-07-17,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00350,Aroura (Home Fragrance),Amazon,2026-07-17,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00351,LittleNest (Baby Care),Flipkart,2026-07-17,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00352,LittleNest (Baby Care),App Store,2026-07-17,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00353,LittleNest (Baby Care),Flipkart,2026-07-17,5,"Great value for money, will gift this to my whole family",positive_praise
+R00354,LittleNest (Baby Care),Instagram Comments,2026-07-17,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00355,LittleNest (Baby Care),Play Store,2026-07-17,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00356,LittleNest (Baby Care),Flipkart,2026-07-17,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00357,LittleNest (Baby Care),WhatsApp Business,2026-07-17,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00358,LittleNest (Baby Care),WhatsApp Business,2026-07-17,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00359,GlowRoot (Skincare),WhatsApp Business,2026-07-18,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00360,GlowRoot (Skincare),WhatsApp Business,2026-07-18,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00361,GlowRoot (Skincare),Flipkart,2026-07-18,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00362,GlowRoot (Skincare),Instagram Comments,2026-07-18,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00363,GlowRoot (Skincare),WhatsApp Business,2026-07-18,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00364,GlowRoot (Skincare),Amazon,2026-07-18,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00365,GlowRoot (Skincare),Play Store,2026-07-18,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00366,GlowRoot (Skincare),WhatsApp Business,2026-07-18,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00367,GlowRoot (Skincare),Flipkart,2026-07-18,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00368,MunchWaale (Snacks),Instagram Comments,2026-07-18,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00369,MunchWaale (Snacks),Flipkart,2026-07-18,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00370,MunchWaale (Snacks),Support Chat,2026-07-18,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00371,MunchWaale (Snacks),Play Store,2026-07-18,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00372,MunchWaale (Snacks),Amazon,2026-07-18,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00373,MunchWaale (Snacks),App Store,2026-07-18,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00374,Vitalis (Wellness),Support Chat,2026-07-18,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00375,Vitalis (Wellness),WhatsApp Business,2026-07-18,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00376,Vitalis (Wellness),Flipkart,2026-07-18,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00377,Vitalis (Wellness),Flipkart,2026-07-18,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00378,Vitalis (Wellness),Instagram Comments,2026-07-18,3,Would love a travel-size version of this for my gym bag,feature_request
+R00379,Vitalis (Wellness),Play Store,2026-07-18,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00380,Vitalis (Wellness),WhatsApp Business,2026-07-18,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00381,Vitalis (Wellness),App Store,2026-07-18,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00382,Vitalis (Wellness),App Store,2026-07-18,3,Subscription auto-renewed at a higher price without clear notice,pricing
+R00383,Aroura (Home Fragrance),Amazon,2026-07-18,3,Subscription auto-renewed at a higher price without clear notice,pricing
+R00384,Aroura (Home Fragrance),App Store,2026-07-18,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00385,Aroura (Home Fragrance),App Store,2026-07-18,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00386,Aroura (Home Fragrance),Play Store,2026-07-18,5,"Great value for money, will gift this to my whole family",positive_praise
+R00387,Aroura (Home Fragrance),Instagram Comments,2026-07-18,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00388,Aroura (Home Fragrance),Support Chat,2026-07-18,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00389,LittleNest (Baby Care),Support Chat,2026-07-18,5,"Great value for money, will gift this to my whole family",positive_praise
+R00390,LittleNest (Baby Care),Flipkart,2026-07-18,4,"Great value for money, will gift this to my whole family",positive_praise
+R00391,LittleNest (Baby Care),Instagram Comments,2026-07-18,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00392,LittleNest (Baby Care),Support Chat,2026-07-18,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00393,LittleNest (Baby Care),App Store,2026-07-18,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00394,LittleNest (Baby Care),Instagram Comments,2026-07-18,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00395,GlowRoot (Skincare),Instagram Comments,2026-07-19,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00396,GlowRoot (Skincare),Play Store,2026-07-19,5,"Great value for money, will gift this to my whole family",positive_praise
+R00397,GlowRoot (Skincare),Amazon,2026-07-19,5,"Great value for money, will gift this to my whole family",positive_praise
+R00398,GlowRoot (Skincare),Amazon,2026-07-19,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00399,GlowRoot (Skincare),App Store,2026-07-19,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00400,GlowRoot (Skincare),App Store,2026-07-19,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00401,GlowRoot (Skincare),App Store,2026-07-19,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00402,GlowRoot (Skincare),App Store,2026-07-19,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00403,GlowRoot (Skincare),Flipkart,2026-07-19,5,"Great value for money, will gift this to my whole family",positive_praise
+R00404,MunchWaale (Snacks),Flipkart,2026-07-19,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00405,MunchWaale (Snacks),Play Store,2026-07-19,1,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00406,MunchWaale (Snacks),App Store,2026-07-19,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00407,MunchWaale (Snacks),Support Chat,2026-07-19,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00408,MunchWaale (Snacks),Flipkart,2026-07-19,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00409,MunchWaale (Snacks),Amazon,2026-07-19,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00410,MunchWaale (Snacks),Support Chat,2026-07-19,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00411,MunchWaale (Snacks),App Store,2026-07-19,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00412,MunchWaale (Snacks),Play Store,2026-07-19,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00413,Vitalis (Wellness),Amazon,2026-07-19,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00414,Vitalis (Wellness),Instagram Comments,2026-07-19,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00415,Vitalis (Wellness),Support Chat,2026-07-19,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00416,Vitalis (Wellness),Instagram Comments,2026-07-19,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00417,Aroura (Home Fragrance),Amazon,2026-07-19,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00418,Aroura (Home Fragrance),Amazon,2026-07-19,4,"Great value for money, will gift this to my whole family",positive_praise
+R00419,Aroura (Home Fragrance),App Store,2026-07-19,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00420,Aroura (Home Fragrance),Play Store,2026-07-19,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00421,Aroura (Home Fragrance),WhatsApp Business,2026-07-19,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00422,Aroura (Home Fragrance),Play Store,2026-07-19,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00423,Aroura (Home Fragrance),Flipkart,2026-07-19,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00424,Aroura (Home Fragrance),Support Chat,2026-07-19,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00425,LittleNest (Baby Care),Support Chat,2026-07-19,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00426,LittleNest (Baby Care),App Store,2026-07-19,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00427,LittleNest (Baby Care),Flipkart,2026-07-19,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00428,LittleNest (Baby Care),App Store,2026-07-19,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00429,LittleNest (Baby Care),Amazon,2026-07-19,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00430,LittleNest (Baby Care),Flipkart,2026-07-19,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00431,LittleNest (Baby Care),Play Store,2026-07-19,5,"Great value for money, will gift this to my whole family",positive_praise
+R00432,GlowRoot (Skincare),Support Chat,2026-07-20,4,"Great value for money, will gift this to my whole family",positive_praise
+R00433,GlowRoot (Skincare),App Store,2026-07-20,5,"Great value for money, will gift this to my whole family",positive_praise
+R00434,GlowRoot (Skincare),Play Store,2026-07-20,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00435,GlowRoot (Skincare),Flipkart,2026-07-20,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00436,GlowRoot (Skincare),Support Chat,2026-07-20,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00437,GlowRoot (Skincare),Play Store,2026-07-20,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00438,GlowRoot (Skincare),WhatsApp Business,2026-07-20,3,Subscription auto-renewed at a higher price without clear notice,pricing
+R00439,GlowRoot (Skincare),WhatsApp Business,2026-07-20,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00440,MunchWaale (Snacks),WhatsApp Business,2026-07-20,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00441,MunchWaale (Snacks),App Store,2026-07-20,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00442,MunchWaale (Snacks),Instagram Comments,2026-07-20,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00443,MunchWaale (Snacks),Play Store,2026-07-20,4,Would love a travel-size version of this for my gym bag,feature_request
+R00444,MunchWaale (Snacks),Amazon,2026-07-20,1,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00445,MunchWaale (Snacks),Instagram Comments,2026-07-20,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00446,MunchWaale (Snacks),Amazon,2026-07-20,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00447,MunchWaale (Snacks),Instagram Comments,2026-07-20,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00448,Vitalis (Wellness),Amazon,2026-07-20,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00449,Vitalis (Wellness),App Store,2026-07-20,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00450,Vitalis (Wellness),Play Store,2026-07-20,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00451,Vitalis (Wellness),Play Store,2026-07-20,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00452,Vitalis (Wellness),WhatsApp Business,2026-07-20,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00453,Vitalis (Wellness),WhatsApp Business,2026-07-20,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00454,Aroura (Home Fragrance),Flipkart,2026-07-20,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00455,Aroura (Home Fragrance),App Store,2026-07-20,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00456,Aroura (Home Fragrance),Play Store,2026-07-20,5,"Great value for money, will gift this to my whole family",positive_praise
+R00457,Aroura (Home Fragrance),Amazon,2026-07-20,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00458,Aroura (Home Fragrance),WhatsApp Business,2026-07-20,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00459,Aroura (Home Fragrance),Flipkart,2026-07-20,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00460,Aroura (Home Fragrance),App Store,2026-07-20,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00461,LittleNest (Baby Care),Amazon,2026-07-20,5,"Great value for money, will gift this to my whole family",positive_praise
+R00462,LittleNest (Baby Care),Instagram Comments,2026-07-20,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00463,LittleNest (Baby Care),WhatsApp Business,2026-07-20,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00464,LittleNest (Baby Care),Amazon,2026-07-20,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00465,GlowRoot (Skincare),Flipkart,2026-07-21,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00466,GlowRoot (Skincare),Flipkart,2026-07-21,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00467,GlowRoot (Skincare),Support Chat,2026-07-21,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00468,GlowRoot (Skincare),Play Store,2026-07-21,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00469,MunchWaale (Snacks),Support Chat,2026-07-21,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00470,MunchWaale (Snacks),Support Chat,2026-07-21,3,Subscription auto-renewed at a higher price without clear notice,pricing
+R00471,MunchWaale (Snacks),App Store,2026-07-21,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00472,MunchWaale (Snacks),App Store,2026-07-21,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00473,MunchWaale (Snacks),Flipkart,2026-07-21,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00474,MunchWaale (Snacks),Amazon,2026-07-21,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00475,MunchWaale (Snacks),Support Chat,2026-07-21,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00476,Vitalis (Wellness),Amazon,2026-07-21,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00477,Vitalis (Wellness),Flipkart,2026-07-21,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00478,Vitalis (Wellness),Amazon,2026-07-21,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00479,Vitalis (Wellness),Flipkart,2026-07-21,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00480,Vitalis (Wellness),Flipkart,2026-07-21,5,"Great value for money, will gift this to my whole family",positive_praise
+R00481,Vitalis (Wellness),Instagram Comments,2026-07-21,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00482,Aroura (Home Fragrance),WhatsApp Business,2026-07-21,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00483,Aroura (Home Fragrance),Play Store,2026-07-21,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00484,Aroura (Home Fragrance),Play Store,2026-07-21,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00485,Aroura (Home Fragrance),Amazon,2026-07-21,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00486,Aroura (Home Fragrance),Support Chat,2026-07-21,5,"Great value for money, will gift this to my whole family",positive_praise
+R00487,LittleNest (Baby Care),WhatsApp Business,2026-07-21,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00488,LittleNest (Baby Care),WhatsApp Business,2026-07-21,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00489,LittleNest (Baby Care),Support Chat,2026-07-21,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00490,LittleNest (Baby Care),WhatsApp Business,2026-07-21,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00491,LittleNest (Baby Care),App Store,2026-07-21,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00492,GlowRoot (Skincare),Amazon,2026-07-22,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00493,GlowRoot (Skincare),WhatsApp Business,2026-07-22,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00494,GlowRoot (Skincare),Support Chat,2026-07-22,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00495,GlowRoot (Skincare),App Store,2026-07-22,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00496,GlowRoot (Skincare),Support Chat,2026-07-22,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00497,MunchWaale (Snacks),Amazon,2026-07-22,5,"Great value for money, will gift this to my whole family",positive_praise
+R00498,MunchWaale (Snacks),Amazon,2026-07-22,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00499,MunchWaale (Snacks),Flipkart,2026-07-22,1,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00500,MunchWaale (Snacks),Support Chat,2026-07-22,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00501,MunchWaale (Snacks),Support Chat,2026-07-22,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00502,Vitalis (Wellness),Instagram Comments,2026-07-22,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00503,Vitalis (Wellness),Amazon,2026-07-22,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00504,Vitalis (Wellness),Play Store,2026-07-22,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00505,Vitalis (Wellness),Amazon,2026-07-22,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00506,Vitalis (Wellness),Support Chat,2026-07-22,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00507,Vitalis (Wellness),Flipkart,2026-07-22,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00508,Vitalis (Wellness),Support Chat,2026-07-22,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00509,Vitalis (Wellness),App Store,2026-07-22,4,"Great value for money, will gift this to my whole family",positive_praise
+R00510,Aroura (Home Fragrance),App Store,2026-07-22,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00511,Aroura (Home Fragrance),Flipkart,2026-07-22,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00512,Aroura (Home Fragrance),Instagram Comments,2026-07-22,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00513,Aroura (Home Fragrance),WhatsApp Business,2026-07-22,4,Would love a travel-size version of this for my gym bag,feature_request
+R00514,Aroura (Home Fragrance),Play Store,2026-07-22,5,"Great value for money, will gift this to my whole family",positive_praise
+R00515,Aroura (Home Fragrance),Instagram Comments,2026-07-22,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00516,Aroura (Home Fragrance),Flipkart,2026-07-22,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00517,Aroura (Home Fragrance),Support Chat,2026-07-22,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00518,LittleNest (Baby Care),Flipkart,2026-07-22,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00519,LittleNest (Baby Care),Flipkart,2026-07-22,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00520,LittleNest (Baby Care),Instagram Comments,2026-07-22,3,Would love a travel-size version of this for my gym bag,feature_request
+R00521,LittleNest (Baby Care),Play Store,2026-07-22,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00522,LittleNest (Baby Care),Play Store,2026-07-22,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00523,LittleNest (Baby Care),Play Store,2026-07-22,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00524,LittleNest (Baby Care),WhatsApp Business,2026-07-22,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00525,LittleNest (Baby Care),Flipkart,2026-07-22,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00526,GlowRoot (Skincare),WhatsApp Business,2026-07-23,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00527,GlowRoot (Skincare),Flipkart,2026-07-23,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00528,GlowRoot (Skincare),Flipkart,2026-07-23,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00529,GlowRoot (Skincare),Amazon,2026-07-23,5,"Great value for money, will gift this to my whole family",positive_praise
+R00530,GlowRoot (Skincare),Instagram Comments,2026-07-23,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00531,GlowRoot (Skincare),Instagram Comments,2026-07-23,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00532,GlowRoot (Skincare),Play Store,2026-07-23,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00533,GlowRoot (Skincare),App Store,2026-07-23,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00534,GlowRoot (Skincare),Support Chat,2026-07-23,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00535,MunchWaale (Snacks),Support Chat,2026-07-23,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00536,MunchWaale (Snacks),Instagram Comments,2026-07-23,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00537,MunchWaale (Snacks),Instagram Comments,2026-07-23,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00538,MunchWaale (Snacks),Amazon,2026-07-23,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00539,MunchWaale (Snacks),Amazon,2026-07-23,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00540,MunchWaale (Snacks),Flipkart,2026-07-23,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00541,Vitalis (Wellness),Support Chat,2026-07-23,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00542,Vitalis (Wellness),App Store,2026-07-23,4,"Great value for money, will gift this to my whole family",positive_praise
+R00543,Vitalis (Wellness),App Store,2026-07-23,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00544,Vitalis (Wellness),Amazon,2026-07-23,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00545,Vitalis (Wellness),Flipkart,2026-07-23,2,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00546,Vitalis (Wellness),Support Chat,2026-07-23,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00547,Vitalis (Wellness),Instagram Comments,2026-07-23,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00548,Vitalis (Wellness),Amazon,2026-07-23,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00549,Aroura (Home Fragrance),WhatsApp Business,2026-07-23,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00550,Aroura (Home Fragrance),Flipkart,2026-07-23,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00551,Aroura (Home Fragrance),Flipkart,2026-07-23,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00552,Aroura (Home Fragrance),App Store,2026-07-23,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00553,Aroura (Home Fragrance),Amazon,2026-07-23,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00554,Aroura (Home Fragrance),App Store,2026-07-23,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00555,LittleNest (Baby Care),Support Chat,2026-07-23,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00556,LittleNest (Baby Care),Flipkart,2026-07-23,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00557,LittleNest (Baby Care),Support Chat,2026-07-23,4,Would love a travel-size version of this for my gym bag,feature_request
+R00558,LittleNest (Baby Care),App Store,2026-07-23,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00559,LittleNest (Baby Care),Play Store,2026-07-23,4,"Great value for money, will gift this to my whole family",positive_praise
+R00560,LittleNest (Baby Care),App Store,2026-07-23,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00561,LittleNest (Baby Care),Support Chat,2026-07-23,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00562,GlowRoot (Skincare),Flipkart,2026-07-24,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00563,GlowRoot (Skincare),WhatsApp Business,2026-07-24,1,"Found what looks like mould inside the sealed pouch, worried about food safety",safety_urgent
+R00564,GlowRoot (Skincare),Instagram Comments,2026-07-24,5,"Great value for money, will gift this to my whole family",positive_praise
+R00565,MunchWaale (Snacks),Amazon,2026-07-24,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00566,MunchWaale (Snacks),App Store,2026-07-24,3,Would love a travel-size version of this for my gym bag,feature_request
+R00567,MunchWaale (Snacks),Play Store,2026-07-24,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00568,MunchWaale (Snacks),Support Chat,2026-07-24,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00569,MunchWaale (Snacks),App Store,2026-07-24,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00570,MunchWaale (Snacks),Flipkart,2026-07-24,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00571,MunchWaale (Snacks),Amazon,2026-07-24,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00572,MunchWaale (Snacks),Instagram Comments,2026-07-24,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00573,Vitalis (Wellness),Flipkart,2026-07-24,3,Would love a travel-size version of this for my gym bag,feature_request
+R00574,Vitalis (Wellness),Support Chat,2026-07-24,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00575,Vitalis (Wellness),Support Chat,2026-07-24,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00576,Vitalis (Wellness),Flipkart,2026-07-24,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00577,Vitalis (Wellness),Amazon,2026-07-24,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00578,Vitalis (Wellness),Amazon,2026-07-24,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00579,Aroura (Home Fragrance),WhatsApp Business,2026-07-24,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00580,Aroura (Home Fragrance),Support Chat,2026-07-24,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00581,Aroura (Home Fragrance),Amazon,2026-07-24,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00582,Aroura (Home Fragrance),Support Chat,2026-07-24,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00583,LittleNest (Baby Care),App Store,2026-07-24,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00584,LittleNest (Baby Care),Flipkart,2026-07-24,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00585,LittleNest (Baby Care),Flipkart,2026-07-24,5,"Great value for money, will gift this to my whole family",positive_praise
+R00586,LittleNest (Baby Care),Amazon,2026-07-24,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00587,LittleNest (Baby Care),Instagram Comments,2026-07-24,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00588,LittleNest (Baby Care),App Store,2026-07-24,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00589,LittleNest (Baby Care),App Store,2026-07-24,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00590,LittleNest (Baby Care),Flipkart,2026-07-24,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00591,LittleNest (Baby Care),Instagram Comments,2026-07-24,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00592,GlowRoot (Skincare),WhatsApp Business,2026-07-25,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00593,GlowRoot (Skincare),Play Store,2026-07-25,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00594,GlowRoot (Skincare),Flipkart,2026-07-25,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00595,GlowRoot (Skincare),Play Store,2026-07-25,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00596,GlowRoot (Skincare),Support Chat,2026-07-25,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00597,GlowRoot (Skincare),Instagram Comments,2026-07-25,4,"Great value for money, will gift this to my whole family",positive_praise
+R00598,MunchWaale (Snacks),Amazon,2026-07-25,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00599,MunchWaale (Snacks),Flipkart,2026-07-25,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00600,MunchWaale (Snacks),Instagram Comments,2026-07-25,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00601,MunchWaale (Snacks),WhatsApp Business,2026-07-25,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00602,MunchWaale (Snacks),WhatsApp Business,2026-07-25,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00603,MunchWaale (Snacks),App Store,2026-07-25,5,"Great value for money, will gift this to my whole family",positive_praise
+R00604,MunchWaale (Snacks),App Store,2026-07-25,1,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00605,MunchWaale (Snacks),Flipkart,2026-07-25,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00606,MunchWaale (Snacks),Amazon,2026-07-25,1,"Found what looks like mould inside the sealed pouch, worried about food safety",safety_urgent
+R00607,Vitalis (Wellness),WhatsApp Business,2026-07-25,3,Would love a travel-size version of this for my gym bag,feature_request
+R00608,Vitalis (Wellness),WhatsApp Business,2026-07-25,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00609,Vitalis (Wellness),Instagram Comments,2026-07-25,4,"Great value for money, will gift this to my whole family",positive_praise
+R00610,Vitalis (Wellness),Support Chat,2026-07-25,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00611,Vitalis (Wellness),Instagram Comments,2026-07-25,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00612,Vitalis (Wellness),Support Chat,2026-07-25,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00613,Vitalis (Wellness),WhatsApp Business,2026-07-25,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00614,Vitalis (Wellness),Amazon,2026-07-25,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00615,Vitalis (Wellness),Play Store,2026-07-25,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00616,Aroura (Home Fragrance),Play Store,2026-07-25,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00617,Aroura (Home Fragrance),App Store,2026-07-25,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00618,Aroura (Home Fragrance),Play Store,2026-07-25,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00619,Aroura (Home Fragrance),Amazon,2026-07-25,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00620,Aroura (Home Fragrance),WhatsApp Business,2026-07-25,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00621,Aroura (Home Fragrance),WhatsApp Business,2026-07-25,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00622,Aroura (Home Fragrance),Support Chat,2026-07-25,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00623,Aroura (Home Fragrance),Flipkart,2026-07-25,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00624,Aroura (Home Fragrance),Amazon,2026-07-25,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00625,LittleNest (Baby Care),Flipkart,2026-07-25,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00626,LittleNest (Baby Care),Flipkart,2026-07-25,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00627,LittleNest (Baby Care),Instagram Comments,2026-07-25,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00628,LittleNest (Baby Care),Amazon,2026-07-25,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00629,LittleNest (Baby Care),WhatsApp Business,2026-07-25,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00630,GlowRoot (Skincare),Amazon,2026-07-26,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00631,GlowRoot (Skincare),WhatsApp Business,2026-07-26,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00632,GlowRoot (Skincare),App Store,2026-07-26,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00633,GlowRoot (Skincare),Flipkart,2026-07-26,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00634,GlowRoot (Skincare),Flipkart,2026-07-26,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00635,GlowRoot (Skincare),WhatsApp Business,2026-07-26,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00636,GlowRoot (Skincare),Flipkart,2026-07-26,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00637,GlowRoot (Skincare),Play Store,2026-07-26,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00638,MunchWaale (Snacks),Instagram Comments,2026-07-26,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00639,MunchWaale (Snacks),Flipkart,2026-07-26,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00640,MunchWaale (Snacks),WhatsApp Business,2026-07-26,4,Would love a travel-size version of this for my gym bag,feature_request
+R00641,MunchWaale (Snacks),App Store,2026-07-26,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00642,Vitalis (Wellness),Amazon,2026-07-26,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00643,Vitalis (Wellness),Support Chat,2026-07-26,1,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00644,Vitalis (Wellness),Instagram Comments,2026-07-26,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00645,Vitalis (Wellness),WhatsApp Business,2026-07-26,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00646,Aroura (Home Fragrance),Play Store,2026-07-26,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00647,Aroura (Home Fragrance),Flipkart,2026-07-26,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00648,Aroura (Home Fragrance),WhatsApp Business,2026-07-26,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00649,Aroura (Home Fragrance),App Store,2026-07-26,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00650,Aroura (Home Fragrance),Flipkart,2026-07-26,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00651,Aroura (Home Fragrance),Instagram Comments,2026-07-26,4,Would love a travel-size version of this for my gym bag,feature_request
+R00652,Aroura (Home Fragrance),Instagram Comments,2026-07-26,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00653,LittleNest (Baby Care),Support Chat,2026-07-26,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00654,LittleNest (Baby Care),Amazon,2026-07-26,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00655,LittleNest (Baby Care),Amazon,2026-07-26,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00656,LittleNest (Baby Care),Flipkart,2026-07-26,4,"Great value for money, will gift this to my whole family",positive_praise
+R00657,GlowRoot (Skincare),Support Chat,2026-07-27,4,Would love a travel-size version of this for my gym bag,feature_request
+R00658,GlowRoot (Skincare),Instagram Comments,2026-07-27,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00659,GlowRoot (Skincare),WhatsApp Business,2026-07-27,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00660,GlowRoot (Skincare),App Store,2026-07-27,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00661,GlowRoot (Skincare),App Store,2026-07-27,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00662,GlowRoot (Skincare),Support Chat,2026-07-27,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00663,MunchWaale (Snacks),Amazon,2026-07-27,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00664,MunchWaale (Snacks),Support Chat,2026-07-27,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00665,MunchWaale (Snacks),Support Chat,2026-07-27,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00666,MunchWaale (Snacks),Instagram Comments,2026-07-27,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00667,Vitalis (Wellness),Play Store,2026-07-27,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00668,Vitalis (Wellness),Flipkart,2026-07-27,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00669,Vitalis (Wellness),App Store,2026-07-27,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00670,Vitalis (Wellness),Instagram Comments,2026-07-27,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00671,Vitalis (Wellness),Flipkart,2026-07-27,4,"Great value for money, will gift this to my whole family",positive_praise
+R00672,Vitalis (Wellness),Play Store,2026-07-27,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00673,Vitalis (Wellness),WhatsApp Business,2026-07-27,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00674,Vitalis (Wellness),App Store,2026-07-27,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00675,Vitalis (Wellness),Instagram Comments,2026-07-27,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00676,Aroura (Home Fragrance),Flipkart,2026-07-27,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00677,Aroura (Home Fragrance),App Store,2026-07-27,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00678,Aroura (Home Fragrance),Flipkart,2026-07-27,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00679,Aroura (Home Fragrance),Support Chat,2026-07-27,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00680,LittleNest (Baby Care),Instagram Comments,2026-07-27,4,Would love a travel-size version of this for my gym bag,feature_request
+R00681,LittleNest (Baby Care),Amazon,2026-07-27,5,"Great value for money, will gift this to my whole family",positive_praise
+R00682,LittleNest (Baby Care),Play Store,2026-07-27,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00683,GlowRoot (Skincare),Amazon,2026-07-28,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00684,GlowRoot (Skincare),Support Chat,2026-07-28,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00685,GlowRoot (Skincare),Play Store,2026-07-28,5,"Great value for money, will gift this to my whole family",positive_praise
+R00686,GlowRoot (Skincare),Play Store,2026-07-28,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00687,GlowRoot (Skincare),Amazon,2026-07-28,5,"Great value for money, will gift this to my whole family",positive_praise
+R00688,GlowRoot (Skincare),Instagram Comments,2026-07-28,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00689,GlowRoot (Skincare),App Store,2026-07-28,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00690,MunchWaale (Snacks),Play Store,2026-07-28,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00691,MunchWaale (Snacks),WhatsApp Business,2026-07-28,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00692,MunchWaale (Snacks),Flipkart,2026-07-28,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00693,MunchWaale (Snacks),Play Store,2026-07-28,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00694,Vitalis (Wellness),App Store,2026-07-28,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00695,Vitalis (Wellness),Instagram Comments,2026-07-28,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00696,Vitalis (Wellness),Instagram Comments,2026-07-28,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00697,Vitalis (Wellness),Amazon,2026-07-28,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00698,Vitalis (Wellness),Amazon,2026-07-28,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00699,Vitalis (Wellness),WhatsApp Business,2026-07-28,1,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00700,Vitalis (Wellness),Support Chat,2026-07-28,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00701,Aroura (Home Fragrance),App Store,2026-07-28,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00702,Aroura (Home Fragrance),WhatsApp Business,2026-07-28,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00703,Aroura (Home Fragrance),WhatsApp Business,2026-07-28,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00704,LittleNest (Baby Care),App Store,2026-07-28,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00705,LittleNest (Baby Care),Play Store,2026-07-28,4,Would love a travel-size version of this for my gym bag,feature_request
+R00706,LittleNest (Baby Care),App Store,2026-07-28,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00707,LittleNest (Baby Care),WhatsApp Business,2026-07-28,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00708,LittleNest (Baby Care),App Store,2026-07-28,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00709,GlowRoot (Skincare),Play Store,2026-07-29,4,Would love a travel-size version of this for my gym bag,feature_request
+R00710,GlowRoot (Skincare),Support Chat,2026-07-29,4,"Great value for money, will gift this to my whole family",positive_praise
+R00711,GlowRoot (Skincare),Amazon,2026-07-29,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00712,GlowRoot (Skincare),Amazon,2026-07-29,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00713,GlowRoot (Skincare),Amazon,2026-07-29,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00714,MunchWaale (Snacks),Support Chat,2026-07-29,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00715,MunchWaale (Snacks),App Store,2026-07-29,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00716,MunchWaale (Snacks),App Store,2026-07-29,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00717,Vitalis (Wellness),Play Store,2026-07-29,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00718,Vitalis (Wellness),Flipkart,2026-07-29,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00719,Vitalis (Wellness),Flipkart,2026-07-29,3,Would love a travel-size version of this for my gym bag,feature_request
+R00720,Vitalis (Wellness),Support Chat,2026-07-29,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00721,Vitalis (Wellness),WhatsApp Business,2026-07-29,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00722,Vitalis (Wellness),Play Store,2026-07-29,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00723,Aroura (Home Fragrance),App Store,2026-07-29,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00724,Aroura (Home Fragrance),Flipkart,2026-07-29,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00725,Aroura (Home Fragrance),Support Chat,2026-07-29,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00726,Aroura (Home Fragrance),Flipkart,2026-07-29,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00727,LittleNest (Baby Care),Instagram Comments,2026-07-29,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00728,LittleNest (Baby Care),Support Chat,2026-07-29,3,Would love a travel-size version of this for my gym bag,feature_request
+R00729,LittleNest (Baby Care),WhatsApp Business,2026-07-29,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00730,LittleNest (Baby Care),Amazon,2026-07-29,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00731,LittleNest (Baby Care),Instagram Comments,2026-07-29,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00732,LittleNest (Baby Care),Play Store,2026-07-29,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00733,LittleNest (Baby Care),Instagram Comments,2026-07-29,5,"Great value for money, will gift this to my whole family",positive_praise
+R00734,GlowRoot (Skincare),WhatsApp Business,2026-07-30,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00735,GlowRoot (Skincare),App Store,2026-07-30,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00736,GlowRoot (Skincare),Flipkart,2026-07-30,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00737,GlowRoot (Skincare),App Store,2026-07-30,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00738,GlowRoot (Skincare),Flipkart,2026-07-30,5,"Great value for money, will gift this to my whole family",positive_praise
+R00739,GlowRoot (Skincare),Support Chat,2026-07-30,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00740,GlowRoot (Skincare),App Store,2026-07-30,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00741,GlowRoot (Skincare),Play Store,2026-07-30,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00742,MunchWaale (Snacks),Amazon,2026-07-30,4,"Great value for money, will gift this to my whole family",positive_praise
+R00743,MunchWaale (Snacks),Flipkart,2026-07-30,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00744,MunchWaale (Snacks),WhatsApp Business,2026-07-30,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00745,MunchWaale (Snacks),WhatsApp Business,2026-07-30,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00746,MunchWaale (Snacks),WhatsApp Business,2026-07-30,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00747,Vitalis (Wellness),WhatsApp Business,2026-07-30,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00748,Vitalis (Wellness),Play Store,2026-07-30,2,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00749,Vitalis (Wellness),Amazon,2026-07-30,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00750,Vitalis (Wellness),Play Store,2026-07-30,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00751,Vitalis (Wellness),App Store,2026-07-30,5,"Great value for money, will gift this to my whole family",positive_praise
+R00752,Vitalis (Wellness),Flipkart,2026-07-30,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00753,Vitalis (Wellness),Instagram Comments,2026-07-30,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00754,Vitalis (Wellness),Support Chat,2026-07-30,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00755,Vitalis (Wellness),Flipkart,2026-07-30,4,"Great value for money, will gift this to my whole family",positive_praise
+R00756,Aroura (Home Fragrance),App Store,2026-07-30,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00757,Aroura (Home Fragrance),Instagram Comments,2026-07-30,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00758,Aroura (Home Fragrance),Play Store,2026-07-30,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00759,Aroura (Home Fragrance),App Store,2026-07-30,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00760,Aroura (Home Fragrance),App Store,2026-07-30,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00761,Aroura (Home Fragrance),WhatsApp Business,2026-07-30,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00762,Aroura (Home Fragrance),Flipkart,2026-07-30,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00763,Aroura (Home Fragrance),Support Chat,2026-07-30,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00764,LittleNest (Baby Care),App Store,2026-07-30,3,Would love a travel-size version of this for my gym bag,feature_request
+R00765,LittleNest (Baby Care),App Store,2026-07-30,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00766,LittleNest (Baby Care),App Store,2026-07-30,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00767,LittleNest (Baby Care),WhatsApp Business,2026-07-30,5,"Great value for money, will gift this to my whole family",positive_praise
+R00768,LittleNest (Baby Care),App Store,2026-07-30,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00769,GlowRoot (Skincare),Instagram Comments,2026-07-31,5,"Great value for money, will gift this to my whole family",positive_praise
+R00770,GlowRoot (Skincare),Play Store,2026-07-31,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00771,GlowRoot (Skincare),App Store,2026-07-31,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00772,GlowRoot (Skincare),Flipkart,2026-07-31,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00773,GlowRoot (Skincare),App Store,2026-07-31,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00774,GlowRoot (Skincare),Flipkart,2026-07-31,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00775,GlowRoot (Skincare),Amazon,2026-07-31,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00776,GlowRoot (Skincare),Flipkart,2026-07-31,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00777,GlowRoot (Skincare),App Store,2026-07-31,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00778,MunchWaale (Snacks),Amazon,2026-07-31,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00779,MunchWaale (Snacks),WhatsApp Business,2026-07-31,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00780,MunchWaale (Snacks),Flipkart,2026-07-31,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00781,MunchWaale (Snacks),Amazon,2026-07-31,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00782,MunchWaale (Snacks),Instagram Comments,2026-07-31,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00783,MunchWaale (Snacks),Flipkart,2026-07-31,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00784,Vitalis (Wellness),WhatsApp Business,2026-07-31,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00785,Vitalis (Wellness),WhatsApp Business,2026-07-31,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00786,Vitalis (Wellness),App Store,2026-07-31,4,"Great value for money, will gift this to my whole family",positive_praise
+R00787,Vitalis (Wellness),WhatsApp Business,2026-07-31,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00788,Vitalis (Wellness),WhatsApp Business,2026-07-31,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00789,Vitalis (Wellness),App Store,2026-07-31,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00790,Vitalis (Wellness),Instagram Comments,2026-07-31,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00791,Aroura (Home Fragrance),Amazon,2026-07-31,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00792,Aroura (Home Fragrance),Support Chat,2026-07-31,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00793,Aroura (Home Fragrance),App Store,2026-07-31,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00794,Aroura (Home Fragrance),WhatsApp Business,2026-07-31,4,Would love a travel-size version of this for my gym bag,feature_request
+R00795,Aroura (Home Fragrance),Support Chat,2026-07-31,1,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00796,Aroura (Home Fragrance),Flipkart,2026-07-31,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00797,Aroura (Home Fragrance),Instagram Comments,2026-07-31,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00798,Aroura (Home Fragrance),Flipkart,2026-07-31,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00799,LittleNest (Baby Care),Support Chat,2026-07-31,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R00800,LittleNest (Baby Care),Amazon,2026-07-31,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00801,LittleNest (Baby Care),Support Chat,2026-07-31,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00802,LittleNest (Baby Care),Support Chat,2026-07-31,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00803,LittleNest (Baby Care),Flipkart,2026-07-31,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00804,LittleNest (Baby Care),WhatsApp Business,2026-07-31,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00805,GlowRoot (Skincare),Play Store,2026-08-01,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00806,GlowRoot (Skincare),WhatsApp Business,2026-08-01,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00807,GlowRoot (Skincare),Support Chat,2026-08-01,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00808,GlowRoot (Skincare),Play Store,2026-08-01,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00809,GlowRoot (Skincare),Play Store,2026-08-01,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00810,GlowRoot (Skincare),Flipkart,2026-08-01,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00811,GlowRoot (Skincare),WhatsApp Business,2026-08-01,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00812,MunchWaale (Snacks),WhatsApp Business,2026-08-01,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00813,MunchWaale (Snacks),Play Store,2026-08-01,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00814,MunchWaale (Snacks),Play Store,2026-08-01,5,"Great value for money, will gift this to my whole family",positive_praise
+R00815,MunchWaale (Snacks),Play Store,2026-08-01,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00816,Vitalis (Wellness),WhatsApp Business,2026-08-01,5,"Great value for money, will gift this to my whole family",positive_praise
+R00817,Vitalis (Wellness),Flipkart,2026-08-01,2,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00818,Vitalis (Wellness),Amazon,2026-08-01,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00819,Vitalis (Wellness),WhatsApp Business,2026-08-01,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00820,Aroura (Home Fragrance),Support Chat,2026-08-01,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00821,Aroura (Home Fragrance),WhatsApp Business,2026-08-01,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00822,Aroura (Home Fragrance),Flipkart,2026-08-01,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00823,Aroura (Home Fragrance),Instagram Comments,2026-08-01,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00824,Aroura (Home Fragrance),WhatsApp Business,2026-08-01,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00825,Aroura (Home Fragrance),Amazon,2026-08-01,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00826,Aroura (Home Fragrance),Play Store,2026-08-01,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00827,LittleNest (Baby Care),App Store,2026-08-01,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00828,LittleNest (Baby Care),App Store,2026-08-01,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00829,LittleNest (Baby Care),Amazon,2026-08-01,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00830,LittleNest (Baby Care),Flipkart,2026-08-01,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00831,GlowRoot (Skincare),Support Chat,2026-08-02,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00832,GlowRoot (Skincare),Support Chat,2026-08-02,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00833,GlowRoot (Skincare),Amazon,2026-08-02,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00834,GlowRoot (Skincare),Flipkart,2026-08-02,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00835,GlowRoot (Skincare),Instagram Comments,2026-08-02,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00836,GlowRoot (Skincare),Support Chat,2026-08-02,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00837,GlowRoot (Skincare),App Store,2026-08-02,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00838,GlowRoot (Skincare),Amazon,2026-08-02,4,"Great value for money, will gift this to my whole family",positive_praise
+R00839,MunchWaale (Snacks),Support Chat,2026-08-02,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00840,MunchWaale (Snacks),Play Store,2026-08-02,5,"Great value for money, will gift this to my whole family",positive_praise
+R00841,MunchWaale (Snacks),Play Store,2026-08-02,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00842,Vitalis (Wellness),Flipkart,2026-08-02,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00843,Vitalis (Wellness),App Store,2026-08-02,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00844,Vitalis (Wellness),Instagram Comments,2026-08-02,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00845,Vitalis (Wellness),Flipkart,2026-08-02,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00846,Aroura (Home Fragrance),Play Store,2026-08-02,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00847,Aroura (Home Fragrance),Amazon,2026-08-02,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00848,Aroura (Home Fragrance),Instagram Comments,2026-08-02,4,"Great value for money, will gift this to my whole family",positive_praise
+R00849,LittleNest (Baby Care),App Store,2026-08-02,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00850,LittleNest (Baby Care),Support Chat,2026-08-02,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00851,LittleNest (Baby Care),Amazon,2026-08-02,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00852,LittleNest (Baby Care),Instagram Comments,2026-08-02,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00853,LittleNest (Baby Care),WhatsApp Business,2026-08-02,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00854,LittleNest (Baby Care),Support Chat,2026-08-02,1,"Skin started burning and peeling after use, needed medical attention",safety_urgent
+R00855,LittleNest (Baby Care),Play Store,2026-08-02,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00856,LittleNest (Baby Care),Instagram Comments,2026-08-02,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00857,GlowRoot (Skincare),App Store,2026-08-03,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00858,GlowRoot (Skincare),WhatsApp Business,2026-08-03,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00859,GlowRoot (Skincare),Amazon,2026-08-03,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00860,GlowRoot (Skincare),Instagram Comments,2026-08-03,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00861,MunchWaale (Snacks),Flipkart,2026-08-03,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00862,MunchWaale (Snacks),Flipkart,2026-08-03,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00863,MunchWaale (Snacks),Instagram Comments,2026-08-03,4,Would love a travel-size version of this for my gym bag,feature_request
+R00864,MunchWaale (Snacks),Instagram Comments,2026-08-03,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00865,MunchWaale (Snacks),App Store,2026-08-03,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00866,MunchWaale (Snacks),WhatsApp Business,2026-08-03,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00867,Vitalis (Wellness),WhatsApp Business,2026-08-03,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00868,Vitalis (Wellness),App Store,2026-08-03,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00869,Vitalis (Wellness),Play Store,2026-08-03,4,"Great value for money, will gift this to my whole family",positive_praise
+R00870,Vitalis (Wellness),App Store,2026-08-03,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00871,Vitalis (Wellness),App Store,2026-08-03,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00872,Vitalis (Wellness),App Store,2026-08-03,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00873,Aroura (Home Fragrance),Flipkart,2026-08-03,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00874,Aroura (Home Fragrance),Instagram Comments,2026-08-03,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00875,Aroura (Home Fragrance),App Store,2026-08-03,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00876,LittleNest (Baby Care),App Store,2026-08-03,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00877,LittleNest (Baby Care),Flipkart,2026-08-03,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00878,LittleNest (Baby Care),Instagram Comments,2026-08-03,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00879,LittleNest (Baby Care),Flipkart,2026-08-03,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00880,LittleNest (Baby Care),Play Store,2026-08-03,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00881,LittleNest (Baby Care),Instagram Comments,2026-08-03,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00882,LittleNest (Baby Care),Instagram Comments,2026-08-03,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00883,GlowRoot (Skincare),Amazon,2026-08-04,4,"Great value for money, will gift this to my whole family",positive_praise
+R00884,GlowRoot (Skincare),Amazon,2026-08-04,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00885,GlowRoot (Skincare),App Store,2026-08-04,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00886,GlowRoot (Skincare),Play Store,2026-08-04,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00887,GlowRoot (Skincare),Instagram Comments,2026-08-04,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00888,GlowRoot (Skincare),WhatsApp Business,2026-08-04,5,"Great value for money, will gift this to my whole family",positive_praise
+R00889,GlowRoot (Skincare),App Store,2026-08-04,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00890,GlowRoot (Skincare),Amazon,2026-08-04,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00891,MunchWaale (Snacks),Support Chat,2026-08-04,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00892,MunchWaale (Snacks),Instagram Comments,2026-08-04,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00893,MunchWaale (Snacks),Play Store,2026-08-04,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00894,MunchWaale (Snacks),Play Store,2026-08-04,3,Would love a travel-size version of this for my gym bag,feature_request
+R00895,MunchWaale (Snacks),Amazon,2026-08-04,2,"Delivery boy left it outside without any notice, package got wet",delivery
+R00896,MunchWaale (Snacks),App Store,2026-08-04,5,"Great value for money, will gift this to my whole family",positive_praise
+R00897,MunchWaale (Snacks),Amazon,2026-08-04,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00898,MunchWaale (Snacks),Flipkart,2026-08-04,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00899,Vitalis (Wellness),Play Store,2026-08-04,5,"Great value for money, will gift this to my whole family",positive_praise
+R00900,Vitalis (Wellness),Instagram Comments,2026-08-04,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00901,Vitalis (Wellness),Flipkart,2026-08-04,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00902,Vitalis (Wellness),Instagram Comments,2026-08-04,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00903,Vitalis (Wellness),Play Store,2026-08-04,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00904,Vitalis (Wellness),App Store,2026-08-04,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00905,Vitalis (Wellness),Instagram Comments,2026-08-04,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00906,Aroura (Home Fragrance),Flipkart,2026-08-04,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00907,Aroura (Home Fragrance),Support Chat,2026-08-04,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00908,Aroura (Home Fragrance),WhatsApp Business,2026-08-04,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00909,Aroura (Home Fragrance),Support Chat,2026-08-04,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00910,LittleNest (Baby Care),App Store,2026-08-04,5,"Great value for money, will gift this to my whole family",positive_praise
+R00911,LittleNest (Baby Care),Amazon,2026-08-04,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00912,LittleNest (Baby Care),Instagram Comments,2026-08-04,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00913,LittleNest (Baby Care),Support Chat,2026-08-04,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00914,LittleNest (Baby Care),App Store,2026-08-04,3,Would love a travel-size version of this for my gym bag,feature_request
+R00915,LittleNest (Baby Care),Instagram Comments,2026-08-04,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00916,LittleNest (Baby Care),WhatsApp Business,2026-08-04,3,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00917,LittleNest (Baby Care),Play Store,2026-08-04,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R00918,GlowRoot (Skincare),Amazon,2026-08-05,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00919,GlowRoot (Skincare),Instagram Comments,2026-08-05,3,Would love a travel-size version of this for my gym bag,feature_request
+R00920,GlowRoot (Skincare),App Store,2026-08-05,5,"Great value for money, will gift this to my whole family",positive_praise
+R00921,MunchWaale (Snacks),Flipkart,2026-08-05,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00922,MunchWaale (Snacks),App Store,2026-08-05,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00923,MunchWaale (Snacks),Support Chat,2026-08-05,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00924,MunchWaale (Snacks),App Store,2026-08-05,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00925,MunchWaale (Snacks),App Store,2026-08-05,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00926,Vitalis (Wellness),Support Chat,2026-08-05,5,"Great value for money, will gift this to my whole family",positive_praise
+R00927,Vitalis (Wellness),WhatsApp Business,2026-08-05,5,"Great value for money, will gift this to my whole family",positive_praise
+R00928,Vitalis (Wellness),Amazon,2026-08-05,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00929,Vitalis (Wellness),WhatsApp Business,2026-08-05,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00930,Aroura (Home Fragrance),Play Store,2026-08-05,3,Would love a travel-size version of this for my gym bag,feature_request
+R00931,Aroura (Home Fragrance),App Store,2026-08-05,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00932,Aroura (Home Fragrance),Flipkart,2026-08-05,5,"Great value for money, will gift this to my whole family",positive_praise
+R00933,Aroura (Home Fragrance),Play Store,2026-08-05,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00934,Aroura (Home Fragrance),Amazon,2026-08-05,1,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00935,LittleNest (Baby Care),Instagram Comments,2026-08-05,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00936,LittleNest (Baby Care),Play Store,2026-08-05,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00937,LittleNest (Baby Care),Play Store,2026-08-05,2,Price bahut zyada laga compared to the quantity you get,pricing
+R00938,LittleNest (Baby Care),App Store,2026-08-05,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R00939,LittleNest (Baby Care),Flipkart,2026-08-05,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00940,LittleNest (Baby Care),WhatsApp Business,2026-08-05,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00941,LittleNest (Baby Care),Support Chat,2026-08-05,4,Would love a travel-size version of this for my gym bag,feature_request
+R00942,GlowRoot (Skincare),Support Chat,2026-08-06,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00943,GlowRoot (Skincare),App Store,2026-08-06,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00944,GlowRoot (Skincare),WhatsApp Business,2026-08-06,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00945,GlowRoot (Skincare),Instagram Comments,2026-08-06,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00946,GlowRoot (Skincare),Play Store,2026-08-06,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00947,GlowRoot (Skincare),WhatsApp Business,2026-08-06,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00948,GlowRoot (Skincare),Instagram Comments,2026-08-06,3,Saw the same product cheaper on your own website vs marketplace,pricing
+R00949,GlowRoot (Skincare),Play Store,2026-08-06,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00950,GlowRoot (Skincare),Instagram Comments,2026-08-06,1,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00951,MunchWaale (Snacks),Instagram Comments,2026-08-06,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00952,MunchWaale (Snacks),Play Store,2026-08-06,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00953,MunchWaale (Snacks),WhatsApp Business,2026-08-06,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00954,MunchWaale (Snacks),Play Store,2026-08-06,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00955,MunchWaale (Snacks),Play Store,2026-08-06,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00956,MunchWaale (Snacks),Play Store,2026-08-06,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R00957,MunchWaale (Snacks),App Store,2026-08-06,3,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R00958,Vitalis (Wellness),Support Chat,2026-08-06,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00959,Vitalis (Wellness),Flipkart,2026-08-06,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00960,Vitalis (Wellness),Flipkart,2026-08-06,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00961,Vitalis (Wellness),Play Store,2026-08-06,4,"Great value for money, will gift this to my whole family",positive_praise
+R00962,Vitalis (Wellness),Play Store,2026-08-06,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00963,Aroura (Home Fragrance),Support Chat,2026-08-06,3,Would love a travel-size version of this for my gym bag,feature_request
+R00964,Aroura (Home Fragrance),Play Store,2026-08-06,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00965,Aroura (Home Fragrance),Play Store,2026-08-06,4,Would love a travel-size version of this for my gym bag,feature_request
+R00966,Aroura (Home Fragrance),Instagram Comments,2026-08-06,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00967,Aroura (Home Fragrance),App Store,2026-08-06,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00968,Aroura (Home Fragrance),Instagram Comments,2026-08-06,1,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R00969,Aroura (Home Fragrance),Play Store,2026-08-06,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00970,Aroura (Home Fragrance),Support Chat,2026-08-06,1,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R00971,Aroura (Home Fragrance),Play Store,2026-08-06,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00972,LittleNest (Baby Care),Instagram Comments,2026-08-06,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R00973,LittleNest (Baby Care),App Store,2026-08-06,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R00974,LittleNest (Baby Care),WhatsApp Business,2026-08-06,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00975,LittleNest (Baby Care),Support Chat,2026-08-06,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00976,LittleNest (Baby Care),Flipkart,2026-08-06,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R00977,LittleNest (Baby Care),Support Chat,2026-08-06,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R00978,LittleNest (Baby Care),Instagram Comments,2026-08-06,1,"Found what looks like mould inside the sealed pouch, worried about food safety",safety_urgent
+R00979,LittleNest (Baby Care),Flipkart,2026-08-06,3,"Order 9 din late aaya, tracking bhi update nahi ho raha tha",delivery
+R00980,GlowRoot (Skincare),Play Store,2026-08-07,2,"Packet mein product half empty tha, quality control fail lag raha hai",quality_defect
+R00981,GlowRoot (Skincare),Amazon,2026-08-07,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R00982,GlowRoot (Skincare),Play Store,2026-08-07,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R00983,GlowRoot (Skincare),App Store,2026-08-07,5,"Great value for money, will gift this to my whole family",positive_praise
+R00984,GlowRoot (Skincare),Amazon,2026-08-07,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00985,GlowRoot (Skincare),Play Store,2026-08-07,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00986,GlowRoot (Skincare),Instagram Comments,2026-08-07,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R00987,GlowRoot (Skincare),Flipkart,2026-08-07,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R00988,GlowRoot (Skincare),App Store,2026-08-07,4,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R00989,MunchWaale (Snacks),Support Chat,2026-08-07,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R00990,MunchWaale (Snacks),Amazon,2026-08-07,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R00991,MunchWaale (Snacks),WhatsApp Business,2026-08-07,2,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R00992,MunchWaale (Snacks),Play Store,2026-08-07,3,Price bahut zyada laga compared to the quantity you get,pricing
+R00993,MunchWaale (Snacks),WhatsApp Business,2026-08-07,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R00994,Vitalis (Wellness),App Store,2026-08-07,2,"Asked for exchange, they closed the ticket without resolving",customer_service
+R00995,Vitalis (Wellness),Flipkart,2026-08-07,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R00996,Vitalis (Wellness),Flipkart,2026-08-07,3,Would love a travel-size version of this for my gym bag,feature_request
+R00997,Aroura (Home Fragrance),App Store,2026-08-07,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R00998,Aroura (Home Fragrance),Amazon,2026-08-07,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R00999,Aroura (Home Fragrance),Support Chat,2026-08-07,4,"Great value for money, will gift this to my whole family",positive_praise
+R01000,Aroura (Home Fragrance),Instagram Comments,2026-08-07,2,Saw the same product cheaper on your own website vs marketplace,pricing
+R01001,Aroura (Home Fragrance),Instagram Comments,2026-08-07,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01002,Aroura (Home Fragrance),App Store,2026-08-07,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R01003,Aroura (Home Fragrance),Support Chat,2026-08-07,3,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R01004,Aroura (Home Fragrance),App Store,2026-08-07,1,"Delivery boy left it outside without any notice, package got wet",delivery
+R01005,LittleNest (Baby Care),WhatsApp Business,2026-08-07,1,"Skin started burning and peeling after use, needed medical attention",safety_urgent
+R01006,LittleNest (Baby Care),Flipkart,2026-08-07,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01007,LittleNest (Baby Care),App Store,2026-08-07,2,"Bottle cap doesn't close properly, leaking in my bag every time",packaging_failure
+R01008,LittleNest (Baby Care),App Store,2026-08-07,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01009,GlowRoot (Skincare),Instagram Comments,2026-08-08,4,"Great value for money, will gift this to my whole family",positive_praise
+R01010,GlowRoot (Skincare),Instagram Comments,2026-08-08,5,"Great value for money, will gift this to my whole family",positive_praise
+R01011,GlowRoot (Skincare),Play Store,2026-08-08,4,Would love a travel-size version of this for my gym bag,feature_request
+R01012,GlowRoot (Skincare),Flipkart,2026-08-08,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01013,GlowRoot (Skincare),Amazon,2026-08-08,3,Would love a travel-size version of this for my gym bag,feature_request
+R01014,GlowRoot (Skincare),App Store,2026-08-08,2,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R01015,GlowRoot (Skincare),App Store,2026-08-08,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R01016,GlowRoot (Skincare),App Store,2026-08-08,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R01017,MunchWaale (Snacks),Play Store,2026-08-08,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R01018,MunchWaale (Snacks),Flipkart,2026-08-08,4,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R01019,MunchWaale (Snacks),Amazon,2026-08-08,4,"Great value for money, will gift this to my whole family",positive_praise
+R01020,MunchWaale (Snacks),Flipkart,2026-08-08,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R01021,MunchWaale (Snacks),Amazon,2026-08-08,1,"The cream separated in the bottle, feels like a manufacturing issue",quality_defect
+R01022,Vitalis (Wellness),Play Store,2026-08-08,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R01023,Vitalis (Wellness),Instagram Comments,2026-08-08,1,"Chatbot kept looping, never connected to a real agent",customer_service
+R01024,Vitalis (Wellness),WhatsApp Business,2026-08-08,4,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R01025,Vitalis (Wellness),Support Chat,2026-08-08,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R01026,Aroura (Home Fragrance),WhatsApp Business,2026-08-08,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R01027,Aroura (Home Fragrance),Instagram Comments,2026-08-08,4,Would love a travel-size version of this for my gym bag,feature_request
+R01028,Aroura (Home Fragrance),Flipkart,2026-08-08,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R01029,Aroura (Home Fragrance),WhatsApp Business,2026-08-08,2,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R01030,Aroura (Home Fragrance),Instagram Comments,2026-08-08,2,"Product texture is inconsistent, ek batch achha tha but this one is watery",quality_defect
+R01031,Aroura (Home Fragrance),App Store,2026-08-08,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R01032,LittleNest (Baby Care),WhatsApp Business,2026-08-08,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R01033,LittleNest (Baby Care),Amazon,2026-08-08,2,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R01034,LittleNest (Baby Care),Instagram Comments,2026-08-08,1,"Pump dispenser is jammed out of the box, unusable",packaging_failure
+R01035,LittleNest (Baby Care),Flipkart,2026-08-08,1,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
+R01036,LittleNest (Baby Care),Instagram Comments,2026-08-08,1,"Found what looks like mould inside the sealed pouch, worried about food safety",safety_urgent
+R01037,GlowRoot (Skincare),App Store,2026-08-09,5,"Absolutely love this, repurchasing already, best in the category",positive_praise
+R01038,GlowRoot (Skincare),Play Store,2026-08-09,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R01039,GlowRoot (Skincare),Support Chat,2026-08-09,1,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01040,GlowRoot (Skincare),Amazon,2026-08-09,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01041,MunchWaale (Snacks),Support Chat,2026-08-09,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01042,MunchWaale (Snacks),App Store,2026-08-09,4,"Great value for money, will gift this to my whole family",positive_praise
+R01043,MunchWaale (Snacks),Flipkart,2026-08-09,5,"My skin has genuinely improved in 2 weeks, thank you Think9!",positive_praise
+R01044,MunchWaale (Snacks),Instagram Comments,2026-08-09,1,"Wrong item delivered, ordered the 200ml got the 50ml",delivery
+R01045,MunchWaale (Snacks),Play Store,2026-08-09,1,"My daughter broke out in a rash within an hour of using this, please advise urgently",safety_urgent
+R01046,Vitalis (Wellness),App Store,2026-08-09,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R01047,Vitalis (Wellness),Flipkart,2026-08-09,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R01048,Vitalis (Wellness),WhatsApp Business,2026-08-09,5,"Great value for money, will gift this to my whole family",positive_praise
+R01049,Vitalis (Wellness),Support Chat,2026-08-09,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R01050,Vitalis (Wellness),Support Chat,2026-08-09,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R01051,Aroura (Home Fragrance),Instagram Comments,2026-08-09,5,"Great value for money, will gift this to my whole family",positive_praise
+R01052,Aroura (Home Fragrance),Play Store,2026-08-09,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R01053,Aroura (Home Fragrance),Amazon,2026-08-09,4,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R01054,Aroura (Home Fragrance),Support Chat,2026-08-09,1,"Still waiting for my refund after return, 2 weeks ho gaye",delivery
+R01055,Aroura (Home Fragrance),Support Chat,2026-08-09,3,"Please launch an unscented variant, some of us are sensitive to fragrance",feature_request
+R01056,Aroura (Home Fragrance),App Store,2026-08-09,4,"Can you add UPI autopay for subscriptions, card keeps failing",feature_request
+R01057,Aroura (Home Fragrance),App Store,2026-08-09,1,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R01058,Aroura (Home Fragrance),Play Store,2026-08-09,3,"Delivery boy left it outside without any notice, package got wet",delivery
+R01059,Aroura (Home Fragrance),Play Store,2026-08-09,4,Would love a travel-size version of this for my gym bag,feature_request
+R01060,LittleNest (Baby Care),Instagram Comments,2026-08-09,2,"Chatbot kept looping, never connected to a real agent",customer_service
+R01061,LittleNest (Baby Care),Amazon,2026-08-09,5,"Fast delivery and the product khud bhi kamaal ka hai, highly recommend",positive_praise
+R01062,LittleNest (Baby Care),Instagram Comments,2026-08-09,3,Subscription auto-renewed at a higher price without clear notice,pricing
+R01063,LittleNest (Baby Care),Support Chat,2026-08-09,1,"Outer box crushed completely, product bhi damage ho gaya",packaging_failure
+R01064,LittleNest (Baby Care),App Store,2026-08-09,2,"Not the same quality as before, seems like formula changed silently",quality_defect
+R01065,LittleNest (Baby Care),App Store,2026-08-09,1,"Choking hazard - small cap piece came loose from the bottle, please recall check",safety_urgent
+R01066,LittleNest (Baby Care),Instagram Comments,2026-08-09,2,"Seal was already broken when it arrived, product may be contaminated",packaging_failure
+R01067,LittleNest (Baby Care),Instagram Comments,2026-08-09,2,Subscription auto-renewed at a higher price without clear notice,pricing
+R01068,LittleNest (Baby Care),App Store,2026-08-09,2,"Support team ne 3 din tak reply nahi kiya, very disappointing",customer_service
